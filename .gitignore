@@ -1,0 +1,8 @@
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# API keys live outside the repo (~/.config/vbvr/google-keys.json); never commit them.
+*.env
+*keys*.json

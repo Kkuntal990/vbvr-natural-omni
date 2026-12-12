@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "purpose": "Photographic natural transfer with task semantics and plausible mechanics; exact colors, paths, and timing are not acceptance criteria.",
+  "status": "Exploratory pilot, one draw per cell; no comparative superiority claim is justified.",
+  "model": "gemini-omni-1.1-flash",
+  "scenes": [
+    {
+      "id": "O-24-00000",
+      "family": "O-24",
+      "duration_s": 8,
+      "inputs": {
+        "first": "outputs/omni-photoreal/runs/smoke-20260925/O-24/00000/design/natural_first.png",
+        "blender": "outputs/omni-photoreal/runs/smoke-20260925/O-24/00000/guide/guide.mp4",
+        "vbvr": "outputs/bench500/vbvr-bench/In-Domain_50/O-24_domino_chain_gap_analysis_data-generator/00000/ground_truth.mp4"
+      },
+      "first_frame_provenance": "Reuse the existing Gemini photographic first-frame edit to hold appearance constant across input arms. Inspected 2026-09-28: eight standing dominoes, visible gap after the second, oblique camera, warm wood game-table setting. A new plate is a separate experiment.",
+      "setting_short": "eight ivory dominoes on a worn wooden game table in a warmly lit reading room",
+      "appearance": "An oblique, fixed view looks down at a worn honey-brown wooden game table. Eight ivory dominoes with dark recessed pips stand upright in one diagonal row from the upper left toward the lower right. Count from the upper-left end: the first two form a close pair, followed by a conspicuously wider empty gap, then six more closely spaced dominoes. Their bases rest on the same tabletop. A small pale score pad lies behind and to the right of the row. A leather chair, bookshelves and a shaded lamp remain softly visible around the table. Warm lamplight reveals fine wood grain, small scuffs, solid domino thickness and attached contact shadows.",
+      "mapping": {
+        "blender": "The eight pale upright blocks become the eight real ivory dominoes. Preserve the large gap after the second block and the six-piece group beyond it. Keep the table and score pad in their existing roles.",
+        "vbvr": "Replace the eight numbered blue bars, in order from left to right, with eight upright ivory dominoes on a wooden table. Preserve their order and the unusually wide gap between the second and third. Treat the arrow, question text and yellow question icon as diagram annotations, not physical objects; omit them from the footage. Use the described oblique table view."
+      },
+      "action_detailed": "The action begins with the upper-left first domino already starting to tip toward the second, immediately after a small push outside the recorded interval. During roughly the opening second it rotates about its bottom edge under gravity, makes visible contact with the second domino and transfers the push to it. Only then does the second rotate forward in the same direction. The second domino falls onto the wood before it can reach the third: the empty gap is wider than its falling reach. By about two seconds the first two have settled against the tabletop and each other. The remaining six dominoes are never touched and remain upright in their original places for the rest of the shot. Show solid-body rotation, actual contact before the second starts falling, and small natural settling after impact. The two fallen dominoes cannot jump, stretch or slide across the gap. There is no continuing external push, gust or vibration. Let the contact timing be natural rather than mechanically matching the source frame times.",
+      "action_compact": "The upper-left first domino begins tipping toward the second from an initial push. It physically contacts and knocks over the second. The second lands short of the third because the wide gap exceeds its reach. Only these first two fall; the other six remain upright and untouched. After the two fallen pieces settle, hold the unchanged scene.",
+      "invariants": "Keep exactly eight solid dominoes throughout. One continuous shot from a fixed camera, with no cuts or reframing. No added hands, people, duplicate pieces, captions or music. Preserve the gap and which two pieces fall."
+    },
+    {
+      "id": "O-15-00000",
+      "family": "O-15",
+      "duration_s": 6,
+      "inputs": {
+        "first": "outputs/omni-photoreal/runs/smoke-20260925/O-15/00000/design/natural_first.png",
+        "blender": "outputs/omni-photoreal/runs/smoke-20260925/O-15/00000/guide/guide.mp4",
+        "vbvr": "outputs/bench500/vbvr-bench/In-Domain_50/O-15_ball_bounces_given_time_data-generator/00000/ground_truth.mp4"
+      },
+      "first_frame_provenance": "Reuse existing Gemini photographic plate. Inspected 2026-09-28: one black ball, pocketless green square table, oblique camera, three green lamps, wood-paneled parlor. Faint chalk marks are stationary markings, not required trajectory drawings.",
+      "source_observations": "Abstract 50 frames at 10 fps. Dark-ball centroid begins about (115,327), ends near (338,38) in the 512-square source. Rebound order from inspected source and centroid reversals: near cushion, far cushion, near cushion, right cushion, far cushion. Source artificially holds after the fifth collision; do not require a real ball to stop instantaneously. Exact times and coordinates are diagnostic only.",
+      "setting_short": "a single black billiard ball on a green pocketless carom table in a quiet wood-paneled billiard room",
+      "appearance": "A fixed high oblique view shows a square, pocketless carom table with worn green baize, dark rubber cushions and a polished mahogany frame. One black billiard ball rests against the cloth in the left half, nearer the camera than the table center. Faint chalk marks lie flat on the cloth. Three green shaded pendant lamps illuminate the table with soft highlights and localized contact shadows. Wood wall paneling, cue racks, a dark chalkboard, a window with dark red curtains, a leather chair, a coat stand and a small chalk cube form stationary background detail. Keep the complete playing surface and all four cushion faces visible. The ball is a solid, constant-size sphere with a restrained reflection, not a glowing dot.",
+      "mapping": {
+        "blender": "The small dark sphere becomes the single real black billiard ball; the green plane and wooden surround become cloth and solid rubber cushions. Treat pale arrow-like lines only as stationary chalk marks.",
+        "vbvr": "The single black disk becomes one black billiard ball. The four sides of the bounding square become the four solid cushions of a pocketless green billiard table, with near and far sides matching bottom and top in the diagram. The orange velocity arrow is a diagram annotation and is absent from the footage. Use the described high oblique photographic viewpoint."
+      },
+      "action_detailed": "The ball is already rolling from a strike made before the shot starts. It first travels diagonally toward the near cushion and slightly toward the right. It reaches the cushion, visibly contacts the rubber and rebounds toward the far side while continuing rightward. The five cushion contacts follow this order: near, far, near, right, far. The third and fourth contacts are close together near the near-right corner but remain separate real contacts. Between cushions the ball follows a smooth straight rolling path with gradual frictional slowing; it cannot turn in the middle of open cloth. Each collision reverses the velocity component perpendicular to that cushion, approximately preserves the tangential component and loses a little speed. The ball remains on the cloth with a contact shadow directly beneath it. Fit the sequence into the six-second shot with natural pacing, without a cut or time jump. End shortly after the fifth rebound with the ball still rolling away gently. The source's final freeze is not a physical instruction: do not make the ball stop abruptly without a cause.",
+      "action_compact": "The single black ball is already rolling diagonally toward the near cushion and rightward. Show five real cushion contacts in order: near, far, near, right, far. It rolls straight between contacts, changes direction only upon cushion contact and gradually loses speed. Keep it touching the cloth. End just after the fifth rebound with continued gentle rolling, not an abrupt freeze.",
+      "invariants": "Exactly one ball persists with unchanged size and shape. Keep the complete table visible in one fixed-camera continuous shot. No hands, cues entering, other balls, pockets, scene cuts, camera movement, captions or music. Background objects and chalk marks stay still."
+    }
+  ]
+}

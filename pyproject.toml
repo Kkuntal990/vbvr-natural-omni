@@ -1,0 +1,21 @@
+[project]
+name = "vbvr-natural-omni"
+version = "0.1.0"
+description = "Film the VBVR-Natural Blender clips as photoreal camera footage with Gemini Omni, keeping each task and its answer."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python-headless"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
